@@ -63,6 +63,8 @@ Then download the LineageOS zip (and optionally OpenGAPPS) into the `tank-conver
 3. You need to bridge the **`CLK`** and **`GND`** (ground) points. The exact location is shown in the photo in the XDA guide: **[short point photo](https://xdaforums.com/attachments/fire-tv-stick-2-tank-jpg.4730951/)**.
 4. For ground you can also just hook the wire onto the soldered **metal frame / heatsink** on the board — that is GND too.
 
+![My bench during the exploit: the opened stick, the metal shield removed, the ground wire on the board, a USB-OTG hub and Ubuntu ready. The tablet shows the marked CLK/GND points. The monitors are blurred for privacy.](workbench.jpg)
+
 Full illustrated hardware guide:
 **[XDA: Unlock / Root / TWRP / Unbrick Fire TV Stick 2nd gen (tank)](https://xdaforums.com/t/unlock-root-twrp-unbrick-fire-tv-stick-2nd-gen-tank.3907002/)**
 

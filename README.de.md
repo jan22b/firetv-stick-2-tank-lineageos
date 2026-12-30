@@ -63,6 +63,8 @@ Lade danach die LineageOS-ZIP (und optional OpenGAPPS) in den Ordner `tank-conve
 3. Du musst die Punkte **`CLK`** und **`GND`** (Masse) verbinden. Die genaue Stelle zeigt das Foto im XDA-Guide: **[Foto des Shortpoints](https://xdaforums.com/attachments/fire-tv-stick-2-tank-jpg.4730951/)**.
 4. Für Masse kannst du den Draht auch einfach an den gelöteten **Metallrahmen** (Kühlkörper) auf der Platine hängen, das ist ebenfalls GND.
 
+![Mein Aufbau während des Exploits: der geöffnete Stick, die abgenommene Metallabdeckung, der Masse-Draht an der Platine, ein USB-OTG-Hub und Ubuntu bereit. Das Tablet zeigt die markierten CLK/GND-Punkte. Die Monitore sind aus Datenschutzgründen unkenntlich gemacht.](workbench.jpg)
+
 Vollständige Bild-Anleitung zur Hardware:
 **[XDA: Unlock / Root / TWRP / Unbrick Fire TV Stick 2nd gen (tank)](https://xdaforums.com/t/unlock-root-twrp-unbrick-fire-tv-stick-2nd-gen-tank.3907002/)**
 
